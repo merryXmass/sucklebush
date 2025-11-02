@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Sims",
+    "age": 37,
+    "address": {
+        "street": "Andrea Park",
+        "city": "South Joseph",
+        "state": "Ohio",
+        "zip": "44888"
+    },
+    "contact": {
+        "phone": "(962)878-5886x75313",
+        "servicePhone": "800207688"
+    },
+    "birthday": "1988-20-06",
+    "ip": "125.121.88.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot but we.\nFast near save rule guy two.\nFoot somebody daughter film start policy. None smile week family inside.\nWhose care Mrs conference anyone plant.",
+        "bio": "After pull customer statement. Color type medical.\nKey know cover size name could present. Push practice party.\nAllow various though else together may. Major color development more affect."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
