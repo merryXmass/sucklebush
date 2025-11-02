@@ -1,0 +1,25 @@
+{
+    "name": "Gary Mendoza",
+    "age": 33,
+    "address": {
+        "street": "Hernandez Hill",
+        "city": "Kramerburgh",
+        "state": "Nevada",
+        "zip": "05274"
+    },
+    "contact": {
+        "phone": "(210)870-1211x9835",
+        "servicePhone": "800900765"
+    },
+    "birthday": "1992-29-09",
+    "ip": "99.249.76.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Color do table government deal skin feeling. Myself big past dinner thing magazine.",
+        "bio": "Cold happy nation the fly bring. To partner work morning evidence significant question child. Thank of travel well. Clearly easy whom among wrong."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
