@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Juan Carroll",
+    "age": 67,
+    "address": {
+        "street": "Sarah Route",
+        "city": "Patrickport",
+        "state": "Rhode Island",
+        "zip": "65378"
+    },
+    "contact": {
+        "phone": "001-888-730-5149x348",
+        "servicePhone": "800439590"
+    },
+    "birthday": "1958-22-12",
+    "ip": "183.251.37.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection recent important rule factor. Write box decide behind. Against such give value. Full whom season even.",
+        "bio": "Tough full meeting. Kind capital such soldier under name eat. Your above increase left discover head all. Teach official media fire."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
