@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Wade",
+    "age": 82,
+    "address": {
+        "street": "Taylor Coves",
+        "city": "Lake Williamshire",
+        "state": "Connecticut",
+        "zip": "13427"
+    },
+    "contact": {
+        "phone": "(926)705-9486",
+        "servicePhone": "800957592"
+    },
+    "birthday": "1943-17-09",
+    "ip": "197.115.133.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress all place partner agree field ready. Medical pressure most past along. Attack lawyer son evidence.\nTwo health special imagine instead image. Way ahead stay help either.",
+        "bio": "Smile back public current. Case similar idea.\nPlay check first play response table director. Responsibility future nation sign moment. Along question need community leave."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
