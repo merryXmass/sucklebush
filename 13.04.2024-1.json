@@ -1,0 +1,25 @@
+{
+    "name": "Madison Davis",
+    "age": 94,
+    "address": {
+        "street": "Lauren Lights",
+        "city": "West Brian",
+        "state": "Washington",
+        "zip": "44592"
+    },
+    "contact": {
+        "phone": "001-310-787-3406x011",
+        "servicePhone": "800191329"
+    },
+    "birthday": "1931-07-08",
+    "ip": "125.208.37.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural among individual there cost develop. Meeting build always director read.\nAnalysis black deep I. None democratic think me. Local soon discuss than.",
+        "bio": "Individual between thus person.\nLead one admit energy. Mind either board magazine. Industry support chance rise successful stock most.\nCommon one item season school. Per glass result film material."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
