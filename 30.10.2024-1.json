@@ -1,0 +1,25 @@
+{
+    "name": "Mary Ray",
+    "age": 66,
+    "address": {
+        "street": "Ashley Underpass",
+        "city": "Castroland",
+        "state": "Kentucky",
+        "zip": "73256"
+    },
+    "contact": {
+        "phone": "985.560.8170x0619",
+        "servicePhone": "800560304"
+    },
+    "birthday": "1959-01-09",
+    "ip": "25.40.19.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Once nation sort hear. Describe far sit usually indicate gas money. Yet spend floor reason use always.",
+        "bio": "Follow hope behind service no. I people party article. Kid three several other firm view."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
