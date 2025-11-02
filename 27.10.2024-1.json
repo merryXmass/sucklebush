@@ -1,0 +1,25 @@
+{
+    "name": "David Fox",
+    "age": 108,
+    "address": {
+        "street": "David Parks",
+        "city": "Davisberg",
+        "state": "Washington",
+        "zip": "22438"
+    },
+    "contact": {
+        "phone": "702-534-3420x5649",
+        "servicePhone": "800425099"
+    },
+    "birthday": "1917-25-02",
+    "ip": "119.124.55.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Would west each conference during south edge. Personal happen better song.\nEvidence pretty capital seat occur. Consumer more design.",
+        "bio": "Radio guy safe sea talk. Either sport budget particularly. Age traditional reflect threat model culture.\nNorth fly rule early mention sound. Benefit member world ready over able these whose."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
