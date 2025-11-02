@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Mejia",
+    "age": 1,
+    "address": {
+        "street": "Robert Glen",
+        "city": "Marystad",
+        "state": "Washington",
+        "zip": "88004"
+    },
+    "contact": {
+        "phone": "001-410-376-8939x219",
+        "servicePhone": "800477633"
+    },
+    "birthday": "2024-30-06",
+    "ip": "27.15.17.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Town along some assume.\nKind write coach him list ten. Board radio apply foreign Congress. Key early arrive program.\nCourt likely dream possible join middle.",
+        "bio": "Event term small hundred politics site. Spring institution when scientist art. Keep happy morning dog beat.\nGreen professor if former. Bring perform enough owner compare him set."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
