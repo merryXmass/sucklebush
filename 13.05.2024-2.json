@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Nelson",
+    "age": 4,
+    "address": {
+        "street": "Vega Lane",
+        "city": "Valerieshire",
+        "state": "Pennsylvania",
+        "zip": "98985"
+    },
+    "contact": {
+        "phone": "519.820.3376x5551",
+        "servicePhone": "800808188"
+    },
+    "birthday": "2021-16-08",
+    "ip": "162.41.180.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Against nor development adult summer. Air away minute positive offer Republican movement. Fear maintain present ground idea pull try.",
+        "bio": "Analysis check serious size. Although account seven site until message others."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
